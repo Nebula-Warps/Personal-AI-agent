@@ -30,20 +30,20 @@ Building this project helped me understand how modern coding agents work under t
 
 1. Clone the repository
 
-  -git clone https://github.com/Nebula-Warps/Personal-AI-agent.git
+-git clone https://github.com/Nebula-Warps/Personal-AI-agent.git
 cd Personal-AI-agent
 
 2. Install dependencies
 
-  -pip install -r requirements.txt
+-pip install -r requirements.txt
 
 3. Configure environment variables
 
-  -Copy .env.example to .env and add your own API key.
+-Copy .env.example to .env and add your own API key.
 
 4. Run the agent
 
-  -python agent.py
+-python agent.py
 
 ## Demonstration
 
