@@ -49,7 +49,8 @@ cd Personal-AI-agent
 
 The agent has been tested by prompting it to generate a playable Python Snake game within its designated workspace.
 
-<img width="1080" height="1440" alt="image" src="https://github.com/user-attachments/assets/cd200794-25db-486c-b53f-858796301734" />
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/f5bd8d7f-6d03-45c6-b5ed-ec3d1830505c" />
+
 
 ## Limitations & Safety
 
