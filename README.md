@@ -30,7 +30,7 @@ Building this project helped me understand how modern coding agents work under t
 
 1. Clone the repository
 
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Nebula-Warps/Personal-AI-agent.git
 cd Personal-AI-agent
 
 2. Install dependencies
@@ -49,7 +49,7 @@ python agent.py
 
 The agent has been tested by prompting it to generate a playable Python Snake game within its designated workspace.
 
-[<img width="1080" height="1440" alt="image" src="https://github.com/user-attachments/assets/cd200794-25db-486c-b53f-858796301734" />]
+<img width="1080" height="1440" alt="image" src="https://github.com/user-attachments/assets/cd200794-25db-486c-b53f-858796301734" />
 
 ## Limitations & Safety
 
