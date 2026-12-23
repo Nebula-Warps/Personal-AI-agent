@@ -219,5 +219,15 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# Personal AI Agent - Secrets
+.env
+.env.*
+!.env.example
+api.env
+
+# Local virtual environments
+.venv/
+venv/
+
 # Streamlit
 .streamlit/secrets.toml
