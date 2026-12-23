@@ -31,7 +31,7 @@ Building this project helped me understand how modern coding agents work under t
 1. Clone the repository
 
 -git clone https://github.com/Nebula-Warps/Personal-AI-agent.git
--cd Personal-AI-agent
+cd Personal-AI-agent
 
 2. Install dependencies
 
