@@ -47,14 +47,23 @@ cd Personal-AI-agent
 
 ## Demonstration
 
-The agent has been tested by prompting it to generate a playable Python Snake game within its designated workspace.
+### Snake Game
+
+The agent was prompted to generate a playable Python Snake game within its designated workspace.
 
 <img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/f5bd8d7f-6d03-45c6-b5ed-ec3d1830505c" />
 
+### Mario-Style Platformer
+
+The agent was also tested by prompting it to generate a Mario-style platformer basic starting point in Python.
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/7124a876-9215-4dbc-a386-76771f22fe44" />
+
+Please no that this is a basic starting point, not a finished game. You can use the generated code as a foundation and build your own game on top of it by adding mechanics, levels, visuals and other features.
 
 ## Limitations & Safety
 
-This is an experimental personal project. Workspace restrictions and command guardrails provide safety measures, but they should not be treated as a complete security boundary. Review shell commands and avoid running the agent with access to sensitive files or systems.
+This is an experimental personal project. Workspace restrictions and command guardrails provide safety measures but they should not be treated as a complete security boundary. Please review shell commands and avoid running the agent with access to sensitive files or systems.
 
 ## Future Improvements
 
