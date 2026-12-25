@@ -59,7 +59,7 @@ The agent was also tested by prompting it to generate a Mario-style platformer b
 
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/7124a876-9215-4dbc-a386-76771f22fe44" />
 
-Please no that this is a basic starting point, not a finished game. You can use the generated code as a foundation and build your own game on top of it by adding mechanics, levels, visuals and other features.
+This is a basic starting point, not a finished game. You can use the generated code as a foundation and build your own game on top of it by adding mechanics, levels, visuals and other features.
 
 ## Limitations & Safety
 
