@@ -1,4 +1,4 @@
-Nebula Agent — Custom CLI Coding Agent
+# Nebula Agent — Custom CLI Coding Agent
 
 A lightweight, terminal-based AI coding agent built with Python. Inspired by tools like Claude Code, this project explores the architecture of autonomous LLM agents, tool calling, and workspace safety.
 
